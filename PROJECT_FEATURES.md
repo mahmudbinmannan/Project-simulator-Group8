@@ -4,3 +4,4 @@ I am Mahmud Bin Mannan. >> PROJEC_FEATURES.md
 
 echo Done
 ## T-02: verify
+**Status: Implemented**
